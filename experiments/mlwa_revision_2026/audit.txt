@@ -1,0 +1,11 @@
+Phase 1: CRC OK; internal SHA-256 entries verified: 0; original archive retained.
+Phase 2: CRC OK; internal SHA-256 entries verified: 4; original archive retained.
+Phase 3: CRC OK; internal SHA-256 entries verified: 12; original archive retained.
+Phase 4: CRC OK; internal SHA-256 entries verified: 11; original archive retained.
+Phase 5: CRC OK; internal SHA-256 entries verified: 4; original archive retained.
+Phase 6: CRC OK; internal SHA-256 entries verified: 8; original archive retained.
+Phase 7: CRC OK; internal SHA-256 entries verified: 10; original archive retained.
+Phase 8: CRC OK; internal SHA-256 entries verified: 16; original archive retained.
+Phase 9: CRC OK; internal SHA-256 entries verified: 11; original archive retained.
+Phase 10: CRC OK; internal SHA-256 entries verified: 13; original archive retained.
+Balanced ablation: 72 successful rows, three per condition/method; hashes identical within each condition. Global external: 60 rows, matching digests. Class FPMax: 12 rows, matching digests. CSV and digest checks are not independent re-execution.

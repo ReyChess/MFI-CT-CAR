@@ -1,0 +1,13 @@
+{
+  "dataset": "mushroom",
+  "transactions": 8124,
+  "predictor_attributes": 22,
+  "items": 119,
+  "classes": {
+    "e": 4208,
+    "p": 3916
+  },
+  "missing_cells": 2480,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

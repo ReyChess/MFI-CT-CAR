@@ -1,0 +1,57 @@
+campaign,dataset,support,confidence,metric,proposed,comparator,n_proposed,n_comparator,design,mean_proposed,mean_comparator,difference_comparator_minus_proposed,ci95_low,ci95_high,ratio_of_means
+controlled_c_runs.csv,adult,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,31.627599999999997,39.5906,7.963000000000003,-0.9452939311011974,16.871293931101203,1.2517737672159763
+controlled_c_runs.csv,adult,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,12.2086312,22.5243678,10.3157366,9.173784785093718,11.45768841490628,1.8449543958703576
+controlled_c_runs.csv,adult,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,19.5718,23.5572,3.9854000000000007,2.42817299856523,5.542627001434772,1.20362971213685
+controlled_c_runs.csv,adult,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,3.6832204,7.248768200000001,3.5655478,2.9380844453917248,4.193011154608275,1.9680517082279407
+controlled_c_runs.csv,breast_cancer,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,2.1798,2.5384,0.3586,-0.6701276520745909,1.387327652074591,1.164510505550968
+controlled_c_runs.csv,breast_cancer,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.1590382,0.3109538,0.1519155999999999,0.1353693729240509,0.168461827075949,1.9552145333636823
+controlled_c_runs.csv,breast_cancer,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,1.9348,1.7528,-0.182,-0.9442694515336552,0.5802694515336551,0.9059334298118668
+controlled_c_runs.csv,breast_cancer,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.0693346,0.0957964,0.0264617999999999,0.0072988079969063,0.0456247920030936,1.3816536044053045
+controlled_c_runs.csv,car,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,3.1278,2.1552,-0.9726,-3.3228106147677607,1.3776106147677605,0.6890466142336465
+controlled_c_runs.csv,car,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.1067766,0.1696318,0.0628552,0.0570792253498552,0.0686311746501447,1.5886608114511982
+controlled_c_runs.csv,car,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,2.1884,1.7934,-0.395,-1.1258060265801948,0.3358060265801946,0.8195028331200878
+controlled_c_runs.csv,car,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.0393445999999999,0.0591759999999999,0.0198314,0.0074855171768748,0.0321772828231251,1.504043756957753
+controlled_c_runs.csv,mushroom,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,23.9076,60.5406,36.633,27.82720913492674,45.43879086507327,2.532274255885158
+controlled_c_runs.csv,mushroom,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,19.090067,55.43985819999999,36.349791200000006,28.22702364313356,44.472558756866455,2.9041206717608685
+controlled_c_runs.csv,mushroom,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,10.696000000000002,19.7132,9.0172,6.477364925208131,11.557035074791866,1.8430441286462227
+controlled_c_runs.csv,mushroom,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,5.5283558,15.2963406,9.7679848,8.722506239239816,10.813463360760185,2.7668878692648544
+controlled_c_runs.csv,nursery,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,4.0524,4.302200000000001,0.2498,0.0103190958815134,0.4892809041184865,1.0616424834665878
+controlled_c_runs.csv,nursery,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.3949886,0.7768752000000001,0.3818865999999999,0.3433997024950579,0.420373497504942,1.9668294224187737
+controlled_c_runs.csv,nursery,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,3.568,3.703,0.1350000000000001,-0.0517456048691044,0.3217456048691047,1.0378363228699552
+controlled_c_runs.csv,nursery,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.1305076,0.3042358,0.1737282,0.1708775670895849,0.176578832910415,2.331173050458364
+controlled_c_runs.csv,tic_tac_toe,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,1.9870000000000003,2.334,0.3469999999999999,0.0303367286893535,0.6636632713106463,1.1746351283341718
+controlled_c_runs.csv,tic_tac_toe,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.3210548,0.8476165999999999,0.5265618,0.4204453007989421,0.6326782992010579,2.640099447197176
+controlled_c_runs.csv,tic_tac_toe,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,1.7428,1.5537999999999998,-0.189,-0.7682152942169107,0.3902152942169107,0.8915538214367683
+controlled_c_runs.csv,tic_tac_toe,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,0.0711818,0.1559294,0.0847476,0.0839910624709496,0.0855041375290503,2.1905796144520084
+controlled_c_runs.csv,voting,0.05,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,48.682,123.45059999999998,74.76859999999999,69.82738711282853,79.70981288717145,2.5358571956780733
+controlled_c_runs.csv,voting,0.05,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,46.6405608,121.2520358,74.611475,69.62418515413655,79.59876484586344,2.599712218726152
+controlled_c_runs.csv,voting,0.1,0.8,external_wall_ms,class_seeded,global_filter,5,5,paired AB/BA,15.6186,36.73180000000001,21.1132,19.98030172624198,22.24609827375802,2.351798496664234
+controlled_c_runs.csv,voting,0.1,0.8,controlled_runtime_ms,class_seeded,global_filter,5,5,paired AB/BA,13.827373599999998,34.7048168,20.8774432,19.758664137565397,21.996222262434603,2.5098632469148017
+improved_adult_15runs.csv,adult,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,15,15,"Welch, pairing not established",30.102866666666667,33.7068,3.603933333333334,-1.1759931636116416,8.38385983027831,1.119720602467539
+improved_adult_15runs.csv,adult,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,15,15,"Welch, pairing not established",18.846733333333336,24.506599999999995,5.659866666666659,3.179184919915209,8.14054841341811,1.3003102217537252
+improved_chess_runs.csv,chess,0.25,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1648.752,15889.3038,14240.5518,13006.5149657724,15474.5886342276,9.637170296078487
+improved_chess_runs.csv,chess,0.3,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",169.214,6580.6978,6411.4838,5657.44884773569,7165.51875226431,38.88979517061236
+improved_lower_support_runs.csv,adult,0.01,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,4,"Welch, pairing not established",212.85779999999997,183.14725,-29.710549999999955,-33.96145182712142,-25.459648172878484,0.8604206658153943
+improved_lower_support_runs.csv,adult,0.02,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",77.58340000000001,91.1516,13.56819999999999,3.535033129271529,23.60136687072845,1.1748853491855216
+improved_lower_support_runs.csv,breast_cancer,0.01,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",3.2828000000000004,4.6238,1.3409999999999995,1.1868027195907598,1.4951972804092395,1.4084927500913853
+improved_lower_support_runs.csv,breast_cancer,0.02,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",2.003,2.3502,0.3471999999999999,0.1726983575041588,0.5217016424958411,1.1733399900149777
+improved_lower_support_runs.csv,car,0.01,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.9904,1.4406000000000003,-0.5497999999999994,-0.6442147632674199,-0.4553852367325789,0.7237741157556272
+improved_lower_support_runs.csv,car,0.02,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.773,1.5116,-0.2614000000000001,-0.516351214148966,-0.0064487858510341,0.852566271855612
+improved_lower_support_runs.csv,nursery,0.01,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",9.4726,5.5074000000000005,-3.9652,-8.77074152150615,0.8403415215061507,0.581403205033465
+improved_lower_support_runs.csv,nursery,0.02,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",6.022399999999999,5.0196,-1.0027999999999997,-3.722794037103269,1.71719403710327,0.8334883103081828
+improved_lower_support_runs.csv,tic_tac_toe,0.01,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",11.1186,5.259399999999999,-5.859200000000001,-6.554042408645743,-5.16435759135426,0.4730271796808949
+improved_lower_support_runs.csv,tic_tac_toe,0.02,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",4.0454,2.4066,-1.6387999999999998,-2.212847769979483,-1.0647522300205168,0.5948979087358481
+improved_main_runs.csv,adult,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",62.38100000000001,44.706,-17.675000000000004,-58.402209179454594,23.052209179454582,0.7166605216331896
+improved_main_runs.csv,adult,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",49.891000000000005,41.5766,-8.314400000000006,-55.92129931949757,39.29249931949756,0.8333487001663625
+improved_main_runs.csv,breast_cancer,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.2212,1.2508,0.0296,-0.2167393330854342,0.2759393330854344,1.0242384539796925
+improved_main_runs.csv,breast_cancer,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.2322,1.109,-0.1231999999999999,-0.3956748314530647,0.1492748314530647,0.9000162311313099
+improved_main_runs.csv,car,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.3272,1.5474,0.2201999999999999,-0.1681598290368992,0.6085598290368991,1.1659132007233273
+improved_main_runs.csv,car,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.5761999999999998,1.2312,-0.3449999999999997,-0.7218689033022987,0.0318689033022991,0.7811191473163306
+improved_main_runs.csv,mushroom,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",22.9586,2467.51,2444.5514,1579.6451920715158,3309.457607928484,107.47650118038555
+improved_main_runs.csv,mushroom,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",9.8274,301.6022,291.7748,281.5750834006129,301.974516599387,30.689928160042328
+improved_main_runs.csv,nursery,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",6.675999999999999,4.6756,-2.000399999999999,-7.490111107227503,3.489311107227505,0.7003594967046136
+improved_main_runs.csv,nursery,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",4.5468,6.043200000000001,1.4964000000000004,-2.0342191194917607,5.0270191194917615,1.3291105832673529
+improved_main_runs.csv,tic_tac_toe,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",1.6068000000000002,4.4270000000000005,2.8202000000000003,-5.232744580600805,10.873144580600805,2.755165546427682
+improved_main_runs.csv,tic_tac_toe,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",6.782399999999998,3.0170000000000003,-3.765399999999998,-17.443216757877728,9.91241675787773,0.4448277895730126
+improved_main_runs.csv,voting,0.05,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",54.366200000000006,219.4366,165.0704,26.8964037512516,303.24439624874844,4.036268858224411
+improved_main_runs.csv,voting,0.1,0.8,external_wall_ms,MFI-CT-CAR,FI-CAR,5,5,"Welch, pairing not established",17.8802,45.0462,27.166,3.716053669221349,50.615946330778655,2.519334235634948

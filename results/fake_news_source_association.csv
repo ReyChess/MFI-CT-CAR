@@ -1,0 +1,7 @@
+source,class_0,class_1,total
+NewsML,5335,0,5335
+LIAR-PLUS,4488,5764,10252
+statistic,value,,
+source_only_majority_accuracy,0.71206775,,
+cramers_v,0.55258975,,
+pearson_chi_square,4759.575165,,

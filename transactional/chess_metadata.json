@@ -1,0 +1,13 @@
+{
+  "dataset": "chess",
+  "transactions": 3196,
+  "predictor_attributes": 36,
+  "items": 75,
+  "classes": {
+    "nowin": 1527,
+    "won": 1669
+  },
+  "missing_cells": 0,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

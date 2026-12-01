@@ -1,0 +1,5 @@
+dataset,support,method,n,median_ms,rules
+car,0.1,class_fpmax,3,281.66884099999834,13
+car,0.1,direct,3,1.591937999990023,13
+voting,0.05,class_fpmax,3,469.36097799999743,2702
+voting,0.05,direct,3,52.20865500001537,2702

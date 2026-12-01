@@ -1,0 +1,2 @@
+confidence,dataset,exit_code,external_wall_ms,method,peak_rss_kb,repetition,rules_file_bytes,support,timed_out
+0.8,chess,-9,180005.638,FI,15360,1,1793486848,0.1,1

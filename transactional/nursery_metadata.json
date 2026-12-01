@@ -1,0 +1,16 @@
+{
+  "dataset": "nursery",
+  "transactions": 12960,
+  "predictor_attributes": 8,
+  "items": 32,
+  "classes": {
+    "not_recom": 4320,
+    "priority": 4266,
+    "recommend": 2,
+    "spec_prior": 4044,
+    "very_recom": 328
+  },
+  "missing_cells": 0,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

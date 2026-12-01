@@ -1,0 +1,111 @@
+[
+  {
+    "dataset": "car",
+    "transactions": 1728,
+    "predictor_attributes": 6,
+    "items": 25,
+    "classes": {
+      "acc": 384,
+      "good": 69,
+      "unacc": 1210,
+      "vgood": 65
+    },
+    "missing_cells": 0,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "chess",
+    "transactions": 3196,
+    "predictor_attributes": 36,
+    "items": 75,
+    "classes": {
+      "nowin": 1527,
+      "won": 1669
+    },
+    "missing_cells": 0,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "mushroom",
+    "transactions": 8124,
+    "predictor_attributes": 22,
+    "items": 119,
+    "classes": {
+      "e": 4208,
+      "p": 3916
+    },
+    "missing_cells": 2480,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "nursery",
+    "transactions": 12960,
+    "predictor_attributes": 8,
+    "items": 32,
+    "classes": {
+      "not_recom": 4320,
+      "priority": 4266,
+      "recommend": 2,
+      "spec_prior": 4044,
+      "very_recom": 328
+    },
+    "missing_cells": 0,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "tic_tac_toe",
+    "transactions": 958,
+    "predictor_attributes": 9,
+    "items": 29,
+    "classes": {
+      "negative": 332,
+      "positive": 626
+    },
+    "missing_cells": 0,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "voting",
+    "transactions": 435,
+    "predictor_attributes": 16,
+    "items": 50,
+    "classes": {
+      "democrat": 267,
+      "republican": 168
+    },
+    "missing_cells": 392,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "breast_cancer",
+    "transactions": 286,
+    "predictor_attributes": 9,
+    "items": 45,
+    "classes": {
+      "no-recurrence-events": 201,
+      "recurrence-events": 85
+    },
+    "missing_cells": 9,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  },
+  {
+    "dataset": "adult",
+    "transactions": 48842,
+    "predictor_attributes": 14,
+    "items": 134,
+    "classes": {
+      "<=50K": 37155,
+      ">50K": 11687
+    },
+    "missing_cells": 6465,
+    "class_last_in_output": true,
+    "source": "UCI Machine Learning Repository official static archive"
+  }
+]

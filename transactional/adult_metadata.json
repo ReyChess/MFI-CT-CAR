@@ -1,0 +1,13 @@
+{
+  "dataset": "adult",
+  "transactions": 48842,
+  "predictor_attributes": 14,
+  "items": 134,
+  "classes": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "missing_cells": 6465,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

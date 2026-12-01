@@ -1,0 +1,9 @@
+dataset,UCI_id,official_archive_url,official_record,license
+Adult,2,https://archive.ics.uci.edu/static/public/2/adult.zip,https://archive.ics.uci.edu/dataset/2,CC BY 4.0
+Breast Cancer,14,https://archive.ics.uci.edu/static/public/14/breast+cancer.zip,https://archive.ics.uci.edu/dataset/14,CC BY 4.0
+Car Evaluation,19,https://archive.ics.uci.edu/static/public/19/car+evaluation.zip,https://archive.ics.uci.edu/dataset/19,CC BY 4.0
+Chess King-Rook vs King-Pawn,22,https://archive.ics.uci.edu/static/public/22/chess+king+rook+vs+king+pawn.zip,https://archive.ics.uci.edu/dataset/22,CC BY 4.0
+Mushroom,73,https://archive.ics.uci.edu/static/public/73/mushroom.zip,https://archive.ics.uci.edu/dataset/73,CC BY 4.0
+Nursery,76,https://archive.ics.uci.edu/static/public/76/nursery.zip,https://archive.ics.uci.edu/dataset/76,CC BY 4.0
+Tic-Tac-Toe Endgame,101,https://archive.ics.uci.edu/static/public/101/tic+tac+toe+endgame.zip,https://archive.ics.uci.edu/dataset/101,CC BY 4.0
+Congressional Voting Records,105,https://archive.ics.uci.edu/static/public/105/congressional+voting+records.zip,https://archive.ics.uci.edu/dataset/105,CC BY 4.0

@@ -1,0 +1,13 @@
+{
+  "dataset": "voting",
+  "transactions": 435,
+  "predictor_attributes": 16,
+  "items": 50,
+  "classes": {
+    "democrat": 267,
+    "republican": 168
+  },
+  "missing_cells": 392,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

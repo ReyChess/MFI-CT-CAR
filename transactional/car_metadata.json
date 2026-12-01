@@ -1,0 +1,15 @@
+{
+  "dataset": "car",
+  "transactions": 1728,
+  "predictor_attributes": 6,
+  "items": 25,
+  "classes": {
+    "acc": 384,
+    "good": 69,
+    "unacc": 1210,
+    "vgood": 65
+  },
+  "missing_cells": 0,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

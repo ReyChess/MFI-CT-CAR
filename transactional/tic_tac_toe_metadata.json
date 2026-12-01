@@ -1,0 +1,13 @@
+{
+  "dataset": "tic_tac_toe",
+  "transactions": 958,
+  "predictor_attributes": 9,
+  "items": 29,
+  "classes": {
+    "negative": 332,
+    "positive": 626
+  },
+  "missing_cells": 0,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

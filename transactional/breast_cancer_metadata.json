@@ -1,0 +1,13 @@
+{
+  "dataset": "breast_cancer",
+  "transactions": 286,
+  "predictor_attributes": 9,
+  "items": 45,
+  "classes": {
+    "no-recurrence-events": 201,
+    "recurrence-events": 85
+  },
+  "missing_cells": 9,
+  "class_last_in_output": true,
+  "source": "UCI Machine Learning Repository official static archive"
+}

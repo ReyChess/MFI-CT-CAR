@@ -1,0 +1,8 @@
+bin/
+__pycache__/
+*.pyc
+external/spmf.jar
+data/fake_news/fake_news_discretized_numeric.dat
+data/fake_news/fake_news_discretized_item_mapping.csv
+data/fake_news/MFI_CTOut.txt
+results/fake_news_rule_source_audit.csv

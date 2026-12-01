@@ -1,0 +1,4 @@
+support,confidence,absolute_support,status,oracle_rules,direct_rules,equal,oracle_wall_ms,detail
+0.07,0.8,126,ok,30,30,1,1843.3177229999276,
+0.05,0.8,90,ok,1031,1031,1,2899.824080000144,
+0.03,0.8,54,ok,3138,3138,1,5627.013455999986,
