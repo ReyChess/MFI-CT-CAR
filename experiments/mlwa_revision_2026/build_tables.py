@@ -3,7 +3,7 @@ import sys
 base=P.Path(sys.argv[1]).resolve(); out=P.Path(sys.argv[2]).resolve(); out.mkdir(parents=True,exist_ok=True)
 for d in ['phases','tables']: (out/d).mkdir(exist_ok=True)
 logs=[]; phases={}
-for i in range(1,11):
+for i in range(1,13):
  p=next(base.glob(f'MLWA_December2026_phase{i}_*.zip')); z=zipfile.ZipFile(p); assert z.testzip() is None; phases[i]=z
  count=0
  if 'SHA256SUMS.txt' in z.namelist():
@@ -25,3 +25,6 @@ a=read(10,'class_fpmax.csv');assert (a.status=='ok').all();assert (a.groupby(['d
 save(read(4,'digits_class_oracle.csv'),'digits_oracle.csv');save(read(2,'results.csv'),'sensitivity_full.csv')
 (out/'audit.txt').write_text('\n'.join(logs)+'\nBalanced ablation: 72 successful rows, three per condition/method; hashes identical within each condition. Global external: 60 rows, matching digests. Class FPMax: 12 rows, matching digests. CSV and digest checks are not independent re-execution.\n')
 print('\n'.join(logs));print(s.to_string(index=False))
+
+for i in (11,12):
+ (out/"tables"/f"phase{i}_summary.csv").write_bytes(phases[i].read("summary.csv"))

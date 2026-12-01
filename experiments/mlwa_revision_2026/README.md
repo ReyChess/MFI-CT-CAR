@@ -1,7 +1,7 @@
 # December 2026 experimental evidence
 
 ## Scope and evidence hierarchy
-The endpoint is exact mining of nonempty-antecedent CARs derived from support-maximal class-containing itemsets, followed by confidence filtering. Coverage describes the mined database, not prediction. No classifier, held-out accuracy or generalization claims are made. Historical August experiments remain unchanged. The ten phase ZIPs are preserved byte-for-byte; the original reproducibility and manuscript archives are separate dependencies (not duplicated here). Tables are derived from those phase files, not new mining runs. All timings stay within their campaign; no pooling across environments or timer definitions.
+The endpoint is exact mining of nonempty-antecedent CARs derived from support-maximal class-containing itemsets, followed by confidence filtering. Coverage describes the mined database, not prediction. No classifier, held-out accuracy or generalization claims are made. Historical August experiments remain unchanged. The twelve phase ZIPs are preserved byte-for-byte; the original reproducibility and manuscript archives are separate dependencies (not duplicated here). Tables are derived from those phase files, not new mining runs. All timings stay within their campaign; no pooling across environments or timer definitions.
 
 ## Experimental evidence and interpretation
 1. Retain the original compression and controlled same-source traversal comparisons, adding phase 1 descriptive and contrast results. Report medians and variability; paired AB/BA contrasts only where documented; Welch contrasts elsewhere are exploratory. Five repetitions, unadjusted pointwise intervals, not simultaneous inference. Adult .01 FI-CAR has four recorded runs; the missing fifth has unknown cause. Keep timeouts separate, never impute a completed time.
@@ -17,3 +17,7 @@ The phase 7 C reference implements class-conditioned dense bitset DFS, a feasibl
 
 ## Rebuilding the consolidated tables
 From this directory, run `python build_tables.py phases /path/to/empty/output`. Requires pandas. See the phase archives for the individual experiment protocols. Original archives are retained unchanged.
+
+## Supplementary phases 11–12
+
+Phase 11: targeted five-dataset scalability study, 20 configurations, five paired repetitions, 200 records, 175 successes and 25 timeouts; 80 jointly completed pairs have matching recorded rule digests. Phase 12: mechanism diagnostics and ablations, 10 configurations, 170 records, 162 successes and eight timeouts; successful variants agree on recorded rule digests. Phase 11 uses a five-second wall-time budget; phase 12 uses twelve seconds. Do not pool timings across campaigns. The reference is an independent VM05-inspired C implementation, not original code. Ablations isolate equality pruning and signature filtering within the proposed implementation, not bitmap layout or item ordering. See `experiments/mlwa_revision_2026/phases/` and `tables/phase11_summary.csv`, `tables/phase12_summary.csv` within the experimental evidence directory. Earlier unfavorable results remain unchanged. No classification claims.
